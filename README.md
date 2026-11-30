@@ -295,7 +295,7 @@ examples/          A sample face image for dry runs
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+BSD-3-Clause-Clear — see [LICENSE](LICENSE).
 
 The 3D-printable files in `hardware/pencil-grip/` are **CC BY-SA 4.0**
 (by *eoinedge*, [Thingiverse thing:7382987](https://www.thingiverse.com/thing:7382987));

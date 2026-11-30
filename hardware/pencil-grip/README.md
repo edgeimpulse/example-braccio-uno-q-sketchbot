@@ -13,7 +13,7 @@ repeatable.
 > UNO Q + Edge Impulse Demo* by **eoinedge**, published on Thingiverse:
 > <https://www.thingiverse.com/thing:7382987>.
 > Licensed **CC BY-SA 4.0** (see [LICENSE](LICENSE)). This differs from the
-> repository's MIT license, which does not cover the files in this folder.
+> repository's BSD-3-Clause-Clear license, which does not cover the files in this folder.
 
 ## Files
 
